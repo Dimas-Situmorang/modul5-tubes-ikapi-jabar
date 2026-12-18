@@ -5,10 +5,7 @@ import 'models/store_model.dart';
 import 'navigation/app_routes.dart';
 
 void main() => runApp(
-  BlocProvider(
-    create: (_) => IkapiStoreModel(),
-    child: const IkapiApp(),
-  ),
+  BlocProvider(create: (_) => IkapiStoreModel(), child: const IkapiApp()),
 );
 
 class IkapiApp extends StatelessWidget {
